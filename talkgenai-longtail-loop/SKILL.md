@@ -40,7 +40,7 @@ Poll `get_article` until it is completed.
 
 ## Step 5: draft for the places the AI cites (free)
 1. `get_ai_visibility` with `view='quick_wins'`.
-2. Reddit thread: if `reddit_draft_reply` is in your tool list, use it with the thread `url`. If not, write the reply yourself: answer the question first, say who the user is, no link unless the thread asks for one, under 120 words. Tell the user: read it, rewrite it in your own words, check the subreddit rules, and post it yourself, a few a day at most.
+2. Reddit thread: if `reddit_draft_reply` is in your tool list, use it with the thread `url` and `link=false` (`link=true` only if the thread asks for a link). If not, write the reply yourself: answer the question first, say who the user is, no link unless the thread asks for one, under 120 words. Tell the user: read it, rewrite it in your own words, check the subreddit rules, and post it yourself, a few a day at most.
 3. "Best of" list or directory: draft a short, honest note to the editor, or list the submission fields. The user sends or submits it.
 4. After the user says they did it, `update_ai_visibility_action` with `status='done'`.
 

@@ -27,9 +27,10 @@ Make one table: thread title or URL, subreddit, how many questions and engines c
 
 ## Step 3: check each thread before you draft
 Open each of the top 5 threads. Skip a thread if it is archived or locked, if the subreddit rules ban self-promotion of any kind, or if it is not about the user's buyers. Say why you skipped it.
+If you cannot open Reddit (it often blocks automated requests), say so, do not guess the thread's state, and ask the user to open each thread and check it is not archived or locked and that the subreddit rules allow the reply before they post.
 
 ## Step 4: draft a reply for each thread (free)
-- If `reddit_draft_reply` is in your tool list, call it with the thread `url` (and `relationship` the first time).
+- If `reddit_draft_reply` is in your tool list, call it with the thread `url` and `link=false` (and `relationship` the first time). Pass `link=true` only if the thread asks for a link. If a draft still contains a link the thread did not ask for, remove it before you show the draft.
 - If not, write the reply yourself: answer the exact question in the thread first, add one specific fact or experience from the user's business, say who the user is in one short sentence, no link, under 120 words, no sales words.
 Show each draft with the thread link. Tell the user: read it, rewrite it in your own words, check the subreddit rules, post it yourself, a few a day at most.
 
