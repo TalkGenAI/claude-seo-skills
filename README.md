@@ -25,6 +25,16 @@ New skills are added over time. Star or watch this repo to get them, and see the
 
 Full mode uses the TalkGenAI MCP server. Connect it here: **[talkgen.ai/connect-agent](https://talkgen.ai/gh/connect)**
 
+## The MCP server
+
+The TalkGenAI MCP server lets Claude and other AI agents write SEO articles and publish them to WordPress, Webflow, Shopify, Wix and Framer, as drafts by default. It is hosted, so there is nothing to install.
+
+```bash
+claude mcp add --transport http talkgenai https://app.talkgen.ai/mcp
+```
+
+More: [TalkGenAI/wordpress-seo-mcp](https://github.com/TalkGenAI/wordpress-seo-mcp)
+
 ## Install
 
 ### Use these skills with Claude Code
